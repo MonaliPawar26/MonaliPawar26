@@ -1,82 +1,74 @@
+
+# 👋 Hey, I'm Monali Pawar!
+
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=1000&color=00F7FF&center=true&vCenter=true&width=750&lines=Hey%2C+I'm+Monali+Pawar+%F0%9F%91%8B;Aspiring+Software+Engineer+%F0%9F%92%BB;Full+Stack+Developer+%F0%9F%9A%80;AI+%26+Generative+AI+Enthusiast+%F0%9F%A4%96;Hackathon+Builder+%F0%9F%8F%86" alt="Typing SVG"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=27&duration=2500&pause=900&color=B794F4&center=true&vCenter=true&width=850&lines=Aspiring+Software+Engineer+%F0%9F%92%BB;Full+Stack+Developer+%F0%9F%9A%80;AI+%26+Generative+AI+Enthusiast+%F0%9F%A4%96;Google+Student+Ambassador+2026+%E2%9C%A8;Building+Ideas+Into+Reality+%F0%9F%92%9C" alt="Typing SVG"/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=130&section=header" width="100%"/>
-
-</div>
-
-## 👩🏻‍💻 About Me
-
-Hey! I'm **Monali Pawar**, a Computer Science & Engineering student passionate about technology, innovation, and building meaningful digital solutions.
-
-- 🎓 B.Tech CSE Student
-- 💻 Aspiring Software Engineer
-- 🚀 Full Stack Developer
-- 🤖 AI & Generative AI Enthusiast
-- 🏆 Hackathon Enthusiast
-- 🌱 Always learning and building new things
-- 💡 Passionate about turning ideas into real-world applications
-
----
-
-## 🌐 Connect With Me
-
-<p align="left">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:667eea,100:764ba2&height=130&section=header" width="100%"/>
 
 <a href="https://github.com/MonaliPawar26">
 <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
-
 <a href="https://www.linkedin.com/in/monali-pawar-7749b732a/">
 <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
+<a href="https://leetcode.com/u/monalipawar26/">
+<img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
+</a>
+<a href="https://monali-portfolio.vercel.app/">
+<img src="https://img.shields.io/badge/Portfolio-8B5CF6?style=for-the-badge&logo=vercel&logoColor=white"/>
+</a>
 
-</p>
+<br/><br/>
+
+<img src="https://komarev.com/ghpvc/?username=MonaliPawar26&label=PROFILE%20VIEWS&color=8B5CF6&style=for-the-badge" alt="Profile Views"/>
+
+</div>
 
 ---
 
-## ⚡ Tech Stack
+## 💜 About Me
 
-### 👩🏻‍💻 Languages
+Hey! I'm **Monali Pawar**, a Computer Science & Engineering student passionate about technology, innovation, and building meaningful digital solutions.
 
-<p>
+- 🎓 B.Tech Computer Science & Engineering
+- 🌟 Google Student Ambassador 2026
+- ☁️ AWS Student Builder Group Leader
+- 💻 Aspiring Software Engineer
+- 🤖 AI, Agentic AI & Generative AI Enthusiast
+- 🚀 Full Stack Development Enthusiast
+- 🏆 Hackathon Participant & Team Leader
+- 🌱 Always learning, experimenting and building.
 
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-<img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white"/>
-<img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white"/>
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
-<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
-<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
+> "I don't just want to use technology. I want to build things that make a difference." 💜
 
+---
+
+## ⚡ Tech Arsenal
+
+### 💻 Programming Languages
+
+<p align="left">
+<img src="https://skillicons.dev/icons?i=python,java,c,js,html,css&theme=dark" />
 </p>
 
 ### 🌐 Frameworks & Development
 
-<p>
-
-<img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB"/>
-<img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white"/>
-
+<p align="left">
+<img src="https://skillicons.dev/icons?i=react,flask,nodejs,tailwind&theme=dark" />
 </p>
 
 ### 🗄️ Database & Cloud
 
-<p>
-
-<img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
-<img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white"/>
-
+<p align="left">
+<img src="https://skillicons.dev/icons?i=mysql,mongodb,aws&theme=dark" />
 </p>
 
-### 🛠️ Tools
+### 🛠️ Tools & Platforms
 
-<p>
-
-<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-<img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white"/>
-
+<p align="left">
+<img src="https://skillicons.dev/icons?i=git,github,vscode,vercel,figma&theme=dark" />
 </p>
 
 ---
@@ -85,45 +77,130 @@ Hey! I'm **Monali Pawar**, a Computer Science & Engineering student passionate a
 
 <table>
 <tr>
-
-<td width="50%" align="center">
+<td width="50%" valign="top">
 
 <h3>🤖 BuildBuddy AI</h3>
 
-<p>
-AI-powered coding assistant designed to help developers learn faster, build smarter, and grow confidently.
-</p>
+An AI-powered platform designed to help developers learn faster, build smarter and improve their coding journey.
+
+<br/>
 
 <a href="https://b-2-eta.vercel.app">
-<img src="https://img.shields.io/badge/Live%20Demo-00C7B7?style=for-the-badge&logo=vercel&logoColor=white"/>
+<img src="https://img.shields.io/badge/EXPLORE_PROJECT-8B5CF6?style=for-the-badge&logo=vercel&logoColor=white"/>
 </a>
 
 </td>
 
-<td width="50%" align="center">
+<td width="50%" valign="top">
 
 <h3>🧠 NovaMind</h3>
 
-<p>
-Multi-agent AI research platform following the workflow: Research → Analysis → Strategy → Report.
-</p>
+A multi-agent AI research platform following a structured workflow:
+
+**Research → Analysis → Strategy → Report**
+
+<br/>
 
 <a href="https://nova-arc-engine.vercel.app">
-<img src="https://img.shields.io/badge/Live%20Demo-00C7B7?style=for-the-badge&logo=vercel&logoColor=white"/>
+<img src="https://img.shields.io/badge/EXPLORE_PROJECT-8B5CF6?style=for-the-badge&logo=vercel&logoColor=white"/>
 </a>
 
 </td>
-
 </tr>
 </table>
 
-<p align="center">
+<div align="center">
+
+### ✨ More Projects
 
 <a href="https://github.com/MonaliPawar26?tab=repositories">
-<img src="https://img.shields.io/badge/Explore%20All%20Repositories-181717?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/EXPLORE_ALL_PROJECTS-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
-</p>
+</div>
+
+---
+
+## 🧩 My LeetCode Journey
+
+<div align="center">
+
+### Consistency over perfection. Every problem makes me better. 💜
+
+<a href="https://leetcode.com/u/monalipawar26/">
+<img src="https://img.shields.io/badge/VISIT_MY_LEETCODE_PROFILE-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
+</a>
+
+<br/><br/>
+
+<img src="https://leetcard.jacoblin.cool/monalipawar26?theme=dark&font=Fira%20Code&ext=heatmap" width="100%" alt="Monali's LeetCode Statistics"/>
+
+<br/>
+
+**Learning DSA | Solving Problems | Improving Every Day**
+
+</div>
+
+---
+
+## 📊 GitHub Analytics
+
+<div align="center">
+
+### 💻 My Coding Activity
+
+<img width="49%" src="./profile/stats.svg" alt="GitHub Statistics"/>
+<img width="49%" src="./profile/top-langs.svg" alt="Top Languages"/>
+
+<br/><br/>
+
+### 🔥 Contribution Streak
+
+<img width="75%" src="https://streak-stats.demolab.com?user=MonaliPawar26&theme=tokyonight&hide_border=true" alt="GitHub Contribution Streak"/>
+
+<br/><br/>
+
+### 📅 My Contribution Calendar
+
+<img src="https://ghchart.rshah.org/8B5CF6/MonaliPawar26" width="100%" alt="GitHub Contribution Calendar"/>
+
+</div>
+
+---
+
+## 🌟 Leadership & Community
+
+<div align="center">
+
+| 🌍 Community | 💫 Role |
+|:---|:---|
+| Google Student Ambassador 2026 | Student Ambassador |
+| AWS Student Builder Group | Leader |
+| GirlScript Summer of Code 2026 | Contributor, Mentee & Ambassador |
+| Hackathons | Participant & Team Leader |
+
+</div>
+
+I enjoy collaborating with communities, sharing knowledge, exploring new technologies and helping students discover opportunities in tech.
+
+---
+
+## 🎯 Currently Exploring
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/FULL_STACK_DEVELOPMENT-61DAFB?style=for-the-badge&logo=react&logoColor=black"/>
+<img src="https://img.shields.io/badge/ARTIFICIAL_INTELLIGENCE-8B5CF6?style=for-the-badge&logo=openai&logoColor=white"/>
+<img src="https://img.shields.io/badge/GENERATIVE_AI-FF6F00?style=for-the-badge&logo=google&logoColor=white"/>
+<img src="https://img.shields.io/badge/AWS_CLOUD-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white"/>
+
+</div>
+
+- Building practical full-stack applications.
+- Exploring AI agents and intelligent workflows.
+- Improving DSA and problem-solving skills.
+- Participating in hackathons and open-source initiatives.
+- Exploring cloud technologies and scalable applications.
 
 ---
 
@@ -131,147 +208,70 @@ Multi-agent AI research platform following the workflow: Research → Analysis �
 
 <table>
 <tr>
-
 <td width="33%" align="center">
 
-<h3>🤖 AI Applications</h3>
+### 🤖 AI Applications
 
-<p>
 Building intelligent applications using AI and Generative AI to solve real-world problems.
-</p>
 
 </td>
-
 <td width="33%" align="center">
 
-<h3>🌐 Web Applications</h3>
+### 🌐 Web Applications
 
-<p>
 Creating modern, responsive and user-friendly full-stack applications.
-</p>
 
 </td>
-
 <td width="33%" align="center">
 
-<h3>🚀 Innovation</h3>
+### 🚀 Innovation
 
-<p>
 Exploring ideas through hackathons, projects and open-source development.
-</p>
 
 </td>
-
 </tr>
 </table>
 
 ---
 
-## 📊 GitHub Statistics
+## 🏆 Hackathon & Innovation
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=MonaliPawar26&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github"/>
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MonaliPawar26&layout=compact&theme=tokyonight&hide_border=true"/>
-
-<br><br>
-
-<img width="70%" src="https://streak-stats.demolab.com?user=MonaliPawar26&theme=tokyonight&hide_border=true"/>
+<img src="https://img.shields.io/badge/HACKATHON_ENTHUSIAST-FF6B6B?style=for-the-badge&logo=rocket&logoColor=white"/>
+<img src="https://img.shields.io/badge/OPEN_SOURCE-181717?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/AI_ENTHUSIAST-8B5CF6?style=for-the-badge&logo=openai&logoColor=white"/>
 
 </div>
 
----
-
-## 🎯 Current Focus
-
-<p align="center">
-
-<img src="https://img.shields.io/badge/Full--Stack%20Development-61DAFB?style=for-the-badge&logo=react&logoColor=black"/>
-<img src="https://img.shields.io/badge/Artificial%20Intelligence-8A2BE2?style=for-the-badge&logo=openai&logoColor=white"/>
-<img src="https://img.shields.io/badge/Generative%20AI-FF6F00?style=for-the-badge&logo=google&logoColor=white"/>
-<img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white"/>
-
-</p>
+I love turning creative ideas into working prototypes, collaborating with talented people and learning through real-world challenges.
 
 ---
 
-## 📈 My Developer Journey
-
-<table>
-<tr>
-
-<td align="center" width="25%">
-
-<h3>💻 Code</h3>
-
-<p>Learning and improving every day.</p>
-
-</td>
-
-<td align="center" width="25%">
-
-<h3>🤖 Build</h3>
-
-<p>Turning ideas into useful applications.</p>
-
-</td>
-
-<td align="center" width="25%">
-
-<h3>🚀 Innovate</h3>
-
-<p>Exploring new technologies and solutions.</p>
-
-</td>
-
-<td align="center" width="25%">
-
-<h3>🌱 Grow</h3>
-
-<p>Learning through projects and challenges.</p>
-
-</td>
-
-</tr>
-</table>
-
----
-
-## 🏆 Hackathon & Community
-
-<p align="center">
-
-<img src="https://img.shields.io/badge/Hackathon%20Enthusiast-FF6B6B?style=for-the-badge&logo=rocket&logoColor=white"/>
-
-<img src="https://img.shields.io/badge/Open%20Source-181717?style=for-the-badge&logo=github&logoColor=white"/>
-
-<img src="https://img.shields.io/badge/AI%20Enthusiast-8A2BE2?style=for-the-badge&logo=openai&logoColor=white"/>
-
-<img src="https://img.shields.io/badge/Developer-00C7B7?style=for-the-badge&logo=visualstudiocode&logoColor=white"/>
-
-</p>
-
----
-
-## 💭 Developer Mindset
-
-<p align="center">
-
-<i>"Great things are built one line of code at a time. 💜"</i>
-
-</p>
-
-<h3 align="center">✨ Let's Build Something Amazing!</h3>
-
-<p align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=soft&color=gradient&height=80&section=footer&text=Keep%20Building%20%7C%20Keep%20Learning%20%7C%20Keep%20Growing&fontSize=20&fontColor=ffffff"/>
-
-</p>
+## 💭 My Developer Philosophy
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=110&section=footer" width="100%"/>
+### "Dream. Build. Break. Learn. Repeat." 💜
+
+**Code with curiosity. Build with purpose. Grow without limits.**
+
+<br/>
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=B794F4&center=true&vCenter=true&width=600&lines=Keep+Building+%F0%9F%9A%80;Keep+Learning+%F0%9F%8C%B1;Keep+Growing+%F0%9F%92%9C" alt="Developer Mindset"/>
+
+<br/><br/>
+
+<h2>✨ Let's Build Something Amazing!</h2>
+
+<a href="https://github.com/MonaliPawar26">
+<img src="https://img.shields.io/badge/LET'S_CONNECT-8B5CF6?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+<br/><br/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:764ba2,100:667eea&height=120&section=footer" width="100%"/>
 
 </div>
+
+
